@@ -1,12 +1,5 @@
-# AURORA Headphones
+# Aurora Headphones
 
-Landing page de produto premium
+Landing page experimental de fones de ouvido com animações GSAP.
 
-## Tecnologias
-- HTML
-- CSS
-- JavaScript
-- GSAP (ScrollTrigger)
-
-## Preview
-Projeto focado em UI/UX, animações suaves e storytelling de produto.
+Projeto de interface e apresentação de produto. Sirva `index.html` localmente. As animações dependem dos recursos carregados pela página.
